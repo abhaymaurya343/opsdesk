@@ -1,0 +1,24 @@
+# Go binary artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test artifacts
+*.test
+*.out
+
+# Go build directory
+/backend/opsdesk-backend
+
+# Environment files (contain secrets)
+backend/.env
+
+# Uploads directory (user-generated content)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Go module download cache
+vendor/
+backend/test_bin
